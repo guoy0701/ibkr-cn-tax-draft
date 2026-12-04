@@ -1,0 +1,4 @@
+﻿date,kind,country,currency,amount,foreign_tax,note
+2026-06-30,利息,HK,HKD,1200.00,0,港卡定期利息（样例）
+2026-12-31,interest,HK,HKD,800.00,0,港卡活期利息（样例）
+2026-03-31,工资,GB,GBP,20000.00,3000.00,回国当年英国工资（样例）

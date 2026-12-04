@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlexQueryResponse queryName="SAMPLE_TAX" type="AF">
+<FlexStatements count="1">
+<FlexStatement accountId="U0000000" fromDate="20250101" toDate="20251231" period="Year" whenGenerated="20260105;090000">
+<Trades>
+<Trade accountId="U0000000" currency="USD" assetCategory="STK" symbol="AAA" description="SAMPLE AAA CORP" conid="100001" isin="XX0000000001" listingExchange="NASDAQ" issuerCountryCode="US" tradeID="1" tradeDate="20250310" dateTime="20250310;100000" quantity="100" tradePrice="10.0" proceeds="-1000.00" ibCommission="-1.00" ibCommissionCurrency="USD" taxes="0" buySell="BUY" openCloseIndicator="O" levelOfDetail="EXECUTION" />
+</Trades>
+<CashTransactions>
+</CashTransactions>
+</FlexStatement>
+</FlexStatements>
+</FlexQueryResponse>
